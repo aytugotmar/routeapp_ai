@@ -1,0 +1,72 @@
+{
+    "app": {
+        "title": "RotApp",
+        "tagline": "🌍 Like Hearing from a Friend!"
+    },
+    "form": {
+        "location": "📍 Where to?",
+        "locationPlaceholder": "e.g., Istanbul, Cappadocia",
+        "locationError": "Location is required",
+        "numberOfPeople": "👥 Number of People",
+        "startDate": "📅 Start",
+        "endDate": "🏁 End",
+        "startTime": "🌅 Start Time",
+        "endTime": "🌙 End Time",
+        "budget": "💰 Budget (Per Person)",
+        "budgetPlaceholder": "e.g., 500",
+        "budgetHint": "💡 Enter your average spending (food, transport, entrance, etc.)",
+        "accommodation": "🏨 I want accommodation suggestions",
+        "interests": "✨ Interests",
+        "interestsError": "Select at least 1 interest",
+        "guidePersona": "🎭 Guide Style",
+        "guidePersonaError": "Select a guide",
+        "submit": "🚀 Start Exploring",
+        "aiPowered": "✨ AI-powered personalized recommendations"
+    },
+    "interests": {
+        "history": "History",
+        "food": "Food",
+        "nature": "Nature",
+        "art": "Art",
+        "hidden-gems": "Hidden Gems",
+        "photography": "Photography",
+        "shopping": "Shopping"
+    },
+    "personas": {
+        "dedikoducu-teyze": {
+            "name": "Gossip Aunt",
+            "description": "Funny, full of local secrets and gossip"
+        },
+        "melankolik-sair": {
+            "name": "Melancholic Poet",
+            "description": "Emotional, poetic and deep descriptions"
+        },
+        "enerjik-yerel": {
+            "name": "Energetic Local",
+            "description": "High energy, enthusiastic and exciting"
+        },
+        "tarihci-dede": {
+            "name": "Historian Grandpa",
+            "description": "Deep historical knowledge and stories"
+        }
+    },
+    "swipe": {
+        "like": "LIKE",
+        "skip": "SKIP",
+        "enlarge": "🔍 Enlarge",
+        "viewOnMap": "🗺️ View on Map",
+        "getDirections": "🧭 Get Directions"
+    },
+    "modal": {
+        "close": "Close",
+        "details": "Details",
+        "category": "Category",
+        "estimatedTime": "Estimated Time",
+        "estimatedCost": "Estimated Cost"
+    },
+    "currency": {
+        "TRY": "Turkish Lira",
+        "USD": "US Dollar",
+        "EUR": "Euro"
+    }
+}

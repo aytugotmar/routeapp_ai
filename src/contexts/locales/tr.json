@@ -1,0 +1,247 @@
+{
+    "common": {
+        "loading": "Yükleniyor...",
+        "error": "Bir hata oluştu",
+        "close": "Kapat",
+        "save": "Kaydet",
+        "cancel": "İptal",
+        "next": "Sonraki",
+        "back": "Geri",
+        "submit": "Gönder",
+        "viewMore": "Daha Fazla Gör",
+        "getDirections": "Yol Tarifi Al",
+        "minutes": "dakika"
+    },
+    "home": {
+        "title": "RotApp",
+        "description": "Yapay zeka destekli kişisel seyahat asistanınız sizi bekliyor. Tercihlerinizi belirtin, keşfetmeye başlayın.",
+        "startButton": "Keşfet",
+        "tagline": "Arkadaşından Dinler Gibi!"
+    },
+    "wizard": {
+        "step1": {
+            "title": "Nereyi Keşfetmek İstersiniz?",
+            "subtitle": "Gezilecek şehir veya bölgeyi yazın",
+            "placeholder": "Örn: İstanbul, Kapadokya, Antalya...",
+            "continue": "Devam Et"
+        },
+        "step2": {
+            "title": "Ne Zaman Gideceksiniz?",
+            "subtitle": "Gezi tarihinizi seçin",
+            "today": "Bugün Gezeceğim",
+            "todayDesc": "Şu anda gezilecek yerler bul",
+            "custom": "Tarih Seçimi",
+            "customDesc": "Özel tarih ve saat belirle"
+        },
+        "step3": {
+            "titleToday": "Ne Zamana Kadar Gezeceksiniz?",
+            "titleCustom": "Saat Aralığı Seçin",
+            "subtitleToday": "Bitiş saatini belirleyin veya sadece bakın",
+            "subtitleCustom": "Başlangıç ve bitiş saatlerini ayarlayın",
+            "endTime": "Akşam Kaça Kadar?",
+            "or": "VEYA",
+            "browsing": "Sadece Bakınıyorum 👀",
+            "startDate": "Başlangıç Tarihi",
+            "endDate": "Bitiş Tarihi",
+            "startTime": "Başlangıç Saati",
+            "endTime": "Bitiş Saati"
+        },
+        "step4": {
+            "title": "İlgi Alanlarınız",
+            "subtitle": "Size özel öneriler için seçin (birden fazla seçilebilir)",
+            "accommodation": "Konaklama",
+            "selected": "ilgi alanı seçildi",
+            "discover": "🚀 Keşfet"
+        },
+        "back": "Geri",
+        "continue": "Devam Et"
+    },
+    "preferences": {
+        "title": "Tercihlerinizi Belirleyin",
+        "subtitle": "Size özel deneyim oluşturuyoruz",
+        "yourPreferences": "Tercihleriniz",
+        "editPreferences": "Tercihleri Düzenle",
+        "resetButton": "Tercihleri Sıfırla",
+        "resetConfirm": "Tüm tercihleri sıfırlamak istediğinize emin misiniz? Bu işlem geri alınamaz.",
+        "basicInfo": "Temel Bilgiler",
+        "datesAndTimes": "Tarihler ve Saatler",
+        "budgetAndCurrency": "Bütçe ve Para Birimi",
+        "interestsAndStyle": "İlgi Alanları ve Tarz",
+        "anyTime": "Fark etmez (Tüm gün için planlama yap)",
+        "guidePersonas": {
+            "label": "Rehber Tarzları (Birden fazla seçebilirsiniz)",
+            "hint": "Bir veya daha fazla rehber tarzı seçin"
+        },
+        "destination": {
+            "label": "Nereye gitmek istersiniz?",
+            "placeholder": "Şehir adı girin"
+        },
+        "people": {
+            "label": "Kişi Sayısı",
+            "unit": "kişi"
+        },
+        "dates": {
+            "label": "Tarihler"
+        },
+        "date": {
+            "start": "Başlangıç",
+            "end": "Bitiş"
+        },
+        "time": {
+            "start": "Başlama",
+            "end": "Bitiş"
+        },
+        "duration": {
+            "label": "Ne kadar süre?",
+            "days": "gün"
+        },
+        "budget": {
+            "label": "Bütçe (Kişi Başı)",
+            "placeholder": "Örn: 500",
+            "hint": "Ortalama harcamanızı girin (yemek, ulaşım, giriş vs.)",
+            "options": {
+                "budget": "Ekonomik",
+                "moderate": "Orta",
+                "luxury": "Lüks"
+            }
+        },
+        "currency": {
+            "label": "Para Birimi"
+        },
+        "pace": {
+            "label": "Tempo",
+            "options": {
+                "relaxed": "Rahat",
+                "moderate": "Orta",
+                "fast": "Hızlı"
+            }
+        },
+        "mealTypes": {
+            "label": "Öğün Tercihleri"
+        },
+        "dietary": {
+            "label": "Beslenme Kısıtlamaları"
+        },
+        "weather": {
+            "label": "Hava Tercihi"
+        },
+        "vibe": {
+            "label": "Seyahat Tarzınız",
+            "adventure": "Macera",
+            "relaxation": "Dinlenme",
+            "culture": "Kültür",
+            "nature": "Doğa",
+            "food": "Yemek",
+            "nightlife": "Gece Hayatı"
+        },
+        "accommodation": {
+            "label": "Konaklama Tercihi",
+            "needed": "Konaklama önerisi istiyorum",
+            "hotel": "Otel",
+            "hostel": "Hostel",
+            "airbnb": "Airbnb",
+            "guesthouse": "Pansiyon",
+            "camping": "Kamp"
+        },
+        "interests": {
+            "label": "İlgi Alanları"
+        },
+        "guideStyle": {
+            "label": "Rehber Tarzı"
+        },
+        "transportation": {
+            "label": "Ulaşım Tercihi",
+            "walking": "Yürüyüş",
+            "publicTransit": "Toplu Taşıma",
+            "car": "Araba",
+            "bike": "Bisiklet",
+            "mixed": "Karma"
+        },
+        "startDiscovery": "Keşfetmeye Başla"
+    },
+    "discover": {
+        "title": "Keşfet",
+        "subtitle": "Kaydırarak keşfedin, beğendiğinizi seçin",
+        "generating": "Zevkinize uygun yerler oluşturuluyor...",
+        "loadingMore": "Beğendiklerinize göre yeni yerler ekleniyor...",
+        "noMorePlaces": "Tüm öneriler gösterildi",
+        "noMoreBrowsing": "Daha fazla mekan yok!",
+        "browsingDesc": "Keşfetmeye devam etmek için ana sayfaya dönün",
+        "completed": "Tüm kartlar tamamlandı!",
+        "completedDesc": "Rotanızı görüntülemek için devam edin",
+        "likedPlaces": "beğenilen yer",
+        "viewItinerary": "Rotanızı Görüntüle",
+        "placesRemaining": "mekan kaldı",
+        "like": "Beğen",
+        "skip": "Atla",
+        "skipAndLetAIDecide": "Geç & AI'a Bırak",
+        "finishButton": "✋ Bitir / Uygulamayı Kapat",
+        "instructions": "Kaydırarak keşfet veya butonlara bas",
+        "categories": {
+            "restaurant": "Restoran",
+            "cafe": "Kafe",
+            "museum": "Müze",
+            "park": "Park",
+            "shopping": "Alışveriş",
+            "nightlife": "Gece Hayatı",
+            "beach": "Plaj",
+            "hiking": "Doğa Yürüyüşü",
+            "historical": "Tarihi",
+            "historic": "Tarihi",
+            "viewpoint": "Manzara",
+            "cultural": "Kültürel",
+            "adventure": "Macera",
+            "relaxation": "Dinlenme",
+            "entertainment": "Eğlence",
+            "accommodation": "Konaklama"
+        }
+    },
+    "itinerary": {
+        "title": "Rotanız Hazır!",
+        "subtitle": "Kişiselleştirilmiş gezi planınız",
+        "generating": "Zaman çizelgeniz oluşturuluyor...",
+        "placesSelected": "mekan seçtiniz",
+        "day": "Gün",
+        "timeline": "Zaman Çizelgesi",
+        "map": "Harita",
+        "fullscreen": "Tam Ekran",
+        "exitFullscreen": "Tam Ekrandan Çık",
+        "startOver": "Yeni Arama",
+        "notes": "Notlar",
+        "budget": "Bütçe",
+        "duration": "Süre",
+        "accommodation": "Konaklama",
+        "accommodationOptions": "Konaklama Önerileri",
+        "options": "seçenek",
+        "advantages": "Avantajlar",
+        "amenities": "Olanaklar",
+        "total": "Toplam",
+        "perNight": "gecelik"
+    },
+    "settings": {
+        "language": "Dil",
+        "theme": "Tema",
+        "lightMode": "Aydınlık Mod",
+        "darkMode": "Karanlık Mod"
+    },
+    "errors": {
+        "locationRequired": "Lütfen bir konum girin",
+        "invalidDuration": "Süre 1-30 gün arasında olmalıdır",
+        "invalidBudget": "Lütfen geçerli bir bütçe girin",
+        "noPreferences": "Lütfen en az bir tercih seçin",
+        "generationFailed": "Öneri oluşturma başarısız oldu",
+        "networkError": "Bağlantı hatası. Lütfen tekrar deneyin.",
+        "apiError": "Servis şu anda kullanılamıyor",
+        "noPlacesFound": "Bu kriterlere uygun yer bulunamadı"
+    },
+    "modal": {
+        "placeDetails": "Yer Detayları",
+        "description": "Açıklama",
+        "category": "Kategori",
+        "estimatedCost": "Tahmini Maliyet",
+        "estimatedTime": "Tahmini Süre",
+        "address": "Adres",
+        "hours": "Çalışma Saatleri",
+        "tips": "İpuçları"
+    }
+}

@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+@theme {
+  /* Earth Color Palette - Toprak Kahve, Su Mavi, Bitki Yeşili */
+
+  /* Bitki Yeşili (Plant Green) */
+  --color-plant-50: #f0fdf4;
+  --color-plant-100: #dcfce7;
+  --color-plant-200: #bbf7d0;
+  --color-plant-300: #86efac;
+  --color-plant-400: #4ade80;
+  --color-plant-500: #22c55e;
+  --color-plant-600: #16a34a;
+  --color-plant-700: #15803d;
+  --color-plant-800: #166534;
+  --color-plant-900: #14532d;
+  --color-plant-950: #052e16;
+
+  /* Su Mavisi (Water Blue) */
+  --color-water-50: #f0f9ff;
+  --color-water-100: #e0f2fe;
+  --color-water-200: #bae6fd;
+  --color-water-300: #7dd3fc;
+  --color-water-400: #38bdf8;
+  --color-water-500: #0ea5e9;
+  --color-water-600: #0284c7;
+  --color-water-700: #0369a1;
+  --color-water-800: #075985;
+  --color-water-900: #0c4a6e;
+  --color-water-950: #082f49;
+
+  /* Toprak Kahverengi (Earth Brown) */
+  --color-earth-50: #faf8f5;
+  --color-earth-100: #f5f0e8;
+  --color-earth-200: #e8dcc8;
+  --color-earth-300: #d4bd9a;
+  --color-earth-400: #c09d6b;
+  --color-earth-500: #a67c52;
+  --color-earth-600: #8b6442;
+  --color-earth-700: #6f4e36;
+  --color-earth-800: #5a3f2d;
+  --color-earth-900: #4a3526;
+  --color-earth-950: #2a1e16;
+
+  --color-terracotta-50: #fdf6f3;
+  --color-terracotta-100: #faeae3;
+  --color-terracotta-200: #f4d4c5;
+  --color-terracotta-300: #ecb79d;
+  --color-terracotta-400: #e18f6c;
+  --color-terracotta-500: #d87150;
+  --color-terracotta-600: #c75738;
+  --color-terracotta-700: #a6442f;
+  --color-terracotta-800: #89392b;
+  --color-terracotta-900: #713227;
+  --color-terracotta-950: #3d1712;
+
+  --color-sand-50: #faf9f7;
+  --color-sand-100: #f2efe9;
+  --color-sand-200: #e8e1d5;
+  --color-sand-300: #d8ccb8;
+  --color-sand-400: #c5b195;
+  --color-sand-500: #b69b7d;
+  --color-sand-600: #a98871;
+  --color-sand-700: #8d7060;
+  --color-sand-800: #745d51;
+  --color-sand-900: #5f4d43;
+  --color-sand-950: #322822;
+
+  --color-clay-50: #f7f6f4;
+  --color-clay-100: #ede9e4;
+  --color-clay-200: #ddd5ca;
+  --color-clay-300: #c6b9a8;
+  --color-clay-400: #b09a85;
+  --color-clay-500: #9f846d;
+  --color-clay-600: #917561;
+  --color-clay-700: #796152;
+  --color-clay-800: #655146;
+  --color-clay-900: #53443a;
+  --color-clay-950: #2c231e;
+
+  /* Box Shadows */
+  --shadow-glass: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.08);
+
+  /* Border Radius */
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+}
+
+:root {
+  --background: #faf8f5;
+  --foreground: #2a1e16;
+}
+
+/* Dark Mode */
+.dark {
+  --background: #1a1a1a;
+  --foreground: #f5f0e8;
+}
+
+body {
+  background:
+    linear-gradient(135deg,
+      rgba(220, 252, 231, 0.6) 0%,
+      rgba(186, 230, 253, 0.5) 25%,
+      rgba(254, 243, 199, 0.6) 50%,
+      rgba(253, 186, 116, 0.4) 75%,
+      rgba(134, 239, 172, 0.5) 100%),
+    linear-gradient(45deg, #f0fdf4 0%, #e0f2fe 50%, #fef3c7 100%);
+  color: var(--color-earth-900);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.dark body {
+  background:
+    linear-gradient(135deg,
+      rgba(22, 163, 74, 0.15) 0%,
+      rgba(2, 132, 199, 0.15) 25%,
+      rgba(42, 30, 22, 0.3) 50%,
+      rgba(134, 100, 66, 0.15) 75%,
+      rgba(22, 163, 74, 0.15) 100%),
+    linear-gradient(45deg, #1a1a1a 0%, #1f2937 50%, #2a1e16 100%);
+  color: var(--foreground);
+}
+
+.glass {
+  background: linear-gradient(135deg,
+      rgba(255, 255, 255, 0.9) 0%,
+      rgba(240, 253, 244, 0.85) 50%,
+      rgba(254, 252, 232, 0.9) 100%);
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(134, 239, 172, 0.3);
+  box-shadow: 0 8px 32px 0 rgba(34, 197, 94, 0.1);
+}
+
+.glass-card {
+  background: linear-gradient(135deg,
+      rgba(255, 255, 255, 0.95) 0%,
+      rgba(240, 253, 244, 0.9) 30%,
+      rgba(224, 242, 254, 0.9) 70%,
+      rgba(254, 249, 195, 0.95) 100%);
+  backdrop-filter: blur(24px);
+  box-shadow:
+    0 8px 32px 0 rgba(34, 197, 94, 0.15),
+    0 4px 12px 0 rgba(14, 165, 233, 0.1);
+  border-radius: var(--radius-2xl);
+  border: 2px solid;
+  border-image: linear-gradient(135deg,
+      rgba(134, 239, 172, 0.5) 0%,
+      rgba(125, 211, 252, 0.5) 50%,
+      rgba(251, 191, 36, 0.5) 100%) 1;
+}
+
+.dark .glass-card {
+  background: linear-gradient(135deg,
+      rgba(42, 30, 22, 0.95) 0%,
+      rgba(22, 163, 74, 0.2) 30%,
+      rgba(2, 132, 199, 0.2) 70%,
+      rgba(42, 30, 22, 0.95) 100%);
+  border-image: linear-gradient(135deg,
+      rgba(134, 239, 172, 0.3) 0%,
+      rgba(125, 211, 252, 0.3) 50%,
+      rgba(251, 191, 36, 0.3) 100%) 1;
+}
+
+/* Hide Next.js development indicator */
+nextjs-portal {
+  display: none !important;
+}
+
+#__next-build-watcher {
+  display: none !important;
+}

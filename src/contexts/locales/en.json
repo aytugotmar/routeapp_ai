@@ -1,0 +1,247 @@
+{
+    "common": {
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "close": "Close",
+        "save": "Save",
+        "cancel": "Cancel",
+        "next": "Next",
+        "back": "Back",
+        "submit": "Submit",
+        "viewMore": "View More",
+        "getDirections": "Get Directions",
+        "minutes": "minutes"
+    },
+    "home": {
+        "title": "RotApp",
+        "description": "Your AI-powered personal travel assistant awaits. Set your preferences and start exploring.",
+        "startButton": "Explore",
+        "tagline": "As If Listening From a Friend!"
+    },
+    "wizard": {
+        "step1": {
+            "title": "Where Would You Like to Explore?",
+            "subtitle": "Enter the city or region to visit",
+            "placeholder": "e.g., Istanbul, Cappadocia, Antalya...",
+            "continue": "Continue"
+        },
+        "step2": {
+            "title": "When Are You Going?",
+            "subtitle": "Select your travel date",
+            "today": "Going Today",
+            "todayDesc": "Find places to visit right now",
+            "custom": "Choose Dates",
+            "customDesc": "Set custom date and time"
+        },
+        "step3": {
+            "titleToday": "Until When Will You Explore?",
+            "titleCustom": "Select Time Range",
+            "subtitleToday": "Set end time or just browse",
+            "subtitleCustom": "Set start and end times",
+            "endTime": "Until What Time?",
+            "or": "OR",
+            "browsing": "Just Browsing 👀",
+            "startDate": "Start Date",
+            "endDate": "End Date",
+            "startTime": "Start Time",
+            "endTime": "End Time"
+        },
+        "step4": {
+            "title": "Your Interests",
+            "subtitle": "Select for personalized recommendations (multiple selection allowed)",
+            "accommodation": "Accommodation",
+            "selected": "interests selected",
+            "discover": "🚀 Discover"
+        },
+        "back": "Back",
+        "continue": "Continue"
+    },
+    "preferences": {
+        "title": "Set Your Preferences",
+        "subtitle": "Creating your personalized experience",
+        "yourPreferences": "Your Preferences",
+        "editPreferences": "Edit Preferences",
+        "resetButton": "Reset Preferences",
+        "resetConfirm": "Are you sure you want to reset all preferences? This action cannot be undone.",
+        "basicInfo": "Basic Information",
+        "datesAndTimes": "Dates and Times",
+        "budgetAndCurrency": "Budget and Currency",
+        "interestsAndStyle": "Interests and Style",
+        "anyTime": "Any Time (Plan for the whole day)",
+        "guidePersonas": {
+            "label": "Guide Styles (Multiple selection allowed)",
+            "hint": "Select one or more guide styles"
+        },
+        "destination": {
+            "label": "Where would you like to go?",
+            "placeholder": "Enter city name"
+        },
+        "people": {
+            "label": "Number of People",
+            "unit": "people"
+        },
+        "dates": {
+            "label": "Dates"
+        },
+        "date": {
+            "start": "Start Date",
+            "end": "End Date"
+        },
+        "time": {
+            "start": "Start Time",
+            "end": "End Time"
+        },
+        "duration": {
+            "label": "How long?",
+            "days": "days"
+        },
+        "budget": {
+            "label": "Budget (Per Person)",
+            "placeholder": "e.g: 500",
+            "hint": "Enter average spending (food, transport, entrance, etc.)",
+            "options": {
+                "budget": "Budget",
+                "moderate": "Moderate",
+                "luxury": "Luxury"
+            }
+        },
+        "currency": {
+            "label": "Currency"
+        },
+        "pace": {
+            "label": "Pace",
+            "options": {
+                "relaxed": "Relaxed",
+                "moderate": "Moderate",
+                "fast": "Fast"
+            }
+        },
+        "mealTypes": {
+            "label": "Meal Preferences"
+        },
+        "dietary": {
+            "label": "Dietary Restrictions"
+        },
+        "weather": {
+            "label": "Weather Preference"
+        },
+        "vibe": {
+            "label": "Travel Style",
+            "adventure": "Adventure",
+            "relaxation": "Relaxation",
+            "culture": "Culture",
+            "nature": "Nature",
+            "food": "Food",
+            "nightlife": "Nightlife"
+        },
+        "accommodation": {
+            "label": "Accommodation Preference",
+            "needed": "I want accommodation suggestions",
+            "hotel": "Hotel",
+            "hostel": "Hostel",
+            "airbnb": "Airbnb",
+            "guesthouse": "Guesthouse",
+            "camping": "Camping"
+        },
+        "interests": {
+            "label": "Interests"
+        },
+        "guideStyle": {
+            "label": "Guide Style"
+        },
+        "transportation": {
+            "label": "Transportation Preference",
+            "walking": "Walking",
+            "publicTransit": "Public Transit",
+            "car": "Car",
+            "bike": "Bike",
+            "mixed": "Mixed"
+        },
+        "startDiscovery": "Start Discovery"
+    },
+    "discover": {
+        "title": "Discover",
+        "subtitle": "Swipe to explore, select your favorites",
+        "generating": "Generating places matching your preferences...",
+        "loadingMore": "Adding new places based on your likes...",
+        "noMorePlaces": "All suggestions shown",
+        "noMoreBrowsing": "No more places!",
+        "browsingDesc": "Return to home to continue exploring",
+        "completed": "All cards completed!",
+        "completedDesc": "Continue to view your itinerary",
+        "likedPlaces": "liked place",
+        "viewItinerary": "View Your Itinerary",
+        "placesRemaining": "places remaining",
+        "like": "Like",
+        "skip": "Skip",
+        "skipAndLetAIDecide": "Skip & Let AI Decide",
+        "finishButton": "✋ Finish / Close App",
+        "instructions": "Swipe to explore or tap buttons",
+        "categories": {
+            "restaurant": "Restaurant",
+            "cafe": "Cafe",
+            "museum": "Museum",
+            "park": "Park",
+            "shopping": "Shopping",
+            "nightlife": "Nightlife",
+            "beach": "Beach",
+            "hiking": "Hiking",
+            "historical": "Historical",
+            "historic": "Historic",
+            "viewpoint": "Viewpoint",
+            "cultural": "Cultural",
+            "adventure": "Adventure",
+            "relaxation": "Relaxation",
+            "entertainment": "Entertainment",
+            "accommodation": "Accommodation"
+        }
+    },
+    "itinerary": {
+        "title": "Your Itinerary Is Ready!",
+        "subtitle": "Your personalized travel plan",
+        "generating": "Creating your timeline...",
+        "placesSelected": "places selected",
+        "day": "Day",
+        "timeline": "Timeline",
+        "map": "Map",
+        "fullscreen": "Fullscreen",
+        "exitFullscreen": "Exit Fullscreen",
+        "startOver": "New Search",
+        "notes": "Notes",
+        "budget": "Budget",
+        "duration": "Duration",
+        "accommodation": "Accommodation",
+        "accommodationOptions": "Accommodation Options",
+        "options": "options",
+        "advantages": "Advantages",
+        "amenities": "Amenities",
+        "total": "Total",
+        "perNight": "per night"
+    },
+    "settings": {
+        "language": "Language",
+        "theme": "Theme",
+        "lightMode": "Light Mode",
+        "darkMode": "Dark Mode"
+    },
+    "errors": {
+        "locationRequired": "Please enter a location",
+        "invalidDuration": "Duration must be between 1-30 days",
+        "invalidBudget": "Please enter a valid budget",
+        "noPreferences": "Please select at least one preference",
+        "generationFailed": "Failed to generate suggestions",
+        "networkError": "Network error. Please try again.",
+        "apiError": "Service is currently unavailable",
+        "noPlacesFound": "No places found matching these criteria"
+    },
+    "modal": {
+        "placeDetails": "Place Details",
+        "description": "Description",
+        "category": "Category",
+        "estimatedCost": "Estimated Cost",
+        "estimatedTime": "Estimated Time",
+        "address": "Address",
+        "hours": "Hours",
+        "tips": "Tips"
+    }
+}

@@ -1,0 +1,72 @@
+{
+    "app": {
+        "title": "RotApp",
+        "tagline": "🌍 Bir Arkadaşından Dinler Gibi!"
+    },
+    "form": {
+        "location": "📍 Nereye?",
+        "locationPlaceholder": "Örn: İstanbul, Kapadokya",
+        "locationError": "Konum gerekli",
+        "numberOfPeople": "👥 Kişi Sayısı",
+        "startDate": "📅 Başlangıç",
+        "endDate": "🏁 Bitiş",
+        "startTime": "🌅 Başlama",
+        "endTime": "🌙 Bitiş",
+        "budget": "💰 Bütçe (Kişi Başı)",
+        "budgetPlaceholder": "Örn: 500",
+        "budgetHint": "💡 Ortalama harcamanızı girin (yemek, ulaşım, giriş vs.)",
+        "accommodation": "🏨 Konaklama önerisi istiyorum",
+        "interests": "✨ İlgi Alanları",
+        "interestsError": "En az 1 ilgi alanı seçin",
+        "guidePersona": "🎭 Rehber Tarzı",
+        "guidePersonaError": "Rehber seçin",
+        "submit": "🚀 Keşfe Başla",
+        "aiPowered": "✨ Yapay zeka ile kişiselleştirilmiş öneriler"
+    },
+    "interests": {
+        "history": "Tarih",
+        "food": "Yemek",
+        "nature": "Doğa",
+        "art": "Sanat",
+        "hidden-gems": "Gizli Yerler",
+        "photography": "Fotoğraf",
+        "shopping": "Alışveriş"
+    },
+    "personas": {
+        "dedikoducu-teyze": {
+            "name": "Dedikoducu Teyze",
+            "description": "Komik, yerel sırlar ve dedikodularla dolu anlatım"
+        },
+        "melankolik-sair": {
+            "name": "Melankolik Şair",
+            "description": "Duygusal, şiirsel ve derin betimlemeler"
+        },
+        "enerjik-yerel": {
+            "name": "Enerjik Yerel",
+            "description": "Yüksek enerji, coşkulu ve heyecanlı rehberlik"
+        },
+        "tarihci-dede": {
+            "name": "Tarihçi Dede",
+            "description": "Derin tarihsel bilgiler ve hikayeler"
+        }
+    },
+    "swipe": {
+        "like": "BEĞEN",
+        "skip": "ATLA",
+        "enlarge": "🔍 Büyüt",
+        "viewOnMap": "🗺️ Haritada Gör",
+        "getDirections": "🧭 Yol Tarifi Al"
+    },
+    "modal": {
+        "close": "Kapat",
+        "details": "Detaylar",
+        "category": "Kategori",
+        "estimatedTime": "Tahmini Süre",
+        "estimatedCost": "Tahmini Maliyet"
+    },
+    "currency": {
+        "TRY": "Türk Lirası",
+        "USD": "Amerikan Doları",
+        "EUR": "Euro"
+    }
+}
